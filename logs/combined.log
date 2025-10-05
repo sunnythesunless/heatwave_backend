@@ -1,0 +1,105 @@
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:44:34.910Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:44:38.611Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:44:41.026Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:46:15.172Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:52:29.046Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:52:32.250Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:52:36.391Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:52:39.562Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:52:45.456Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:52:47.439Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:52:51.570Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:52:55.448Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:53:00.687Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:54:56.861Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:55:02.257Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:55:04.107Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:57:19.128Z"}
+{"level":"error","message":"Login error:","timestamp":"2025-09-30T11:57:46.500Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:58:17.458Z"}
+{"level":"error","message":"Login error:","timestamp":"2025-09-30T11:58:22.807Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:59:44.880Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T11:59:48.241Z"}
+{"level":"error","message":"Login error:","timestamp":"2025-09-30T11:59:53.117Z"}
+{"level":"error","message":"Login error:","timestamp":"2025-09-30T12:02:06.787Z"}
+{"level":"error","message":"Login error:","timestamp":"2025-09-30T12:03:41.771Z"}
+{"level":"error","message":"Login error:","timestamp":"2025-09-30T12:09:06.540Z"}
+{"level":"error","message":"Login error:","timestamp":"2025-09-30T12:10:41.082Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T12:12:51.305Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T12:13:01.507Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-09-30T12:13:08.007Z"}
+{"level":"error","message":"Login error:","timestamp":"2025-09-30T12:13:18.490Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-10-03T12:42:25.481Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-10-03T12:42:31.644Z"}
+{"level":"error","message":"Login error:","timestamp":"2025-10-03T12:42:36.361Z"}
+{"level":"info","message":"🚀 Server running on port 3000","timestamp":"2025-10-03T12:47:22.968Z"}
+{"level":"info","message":"🚀 Server running on port 3000","service":"heatwave-api","timestamp":"2025-10-03T12:55:18.999Z"}
+{"level":"info","message":"🚀 Server running on port 3000","service":"heatwave-api","timestamp":"2025-10-03T12:55:37.914Z"}
+{"level":"info","message":"🚀 Server running on port 3000","service":"heatwave-api","timestamp":"2025-10-03T12:55:46.090Z"}
+{"level":"info","message":"🚀 Server running on port 3000","service":"heatwave-api","timestamp":"2025-10-03T12:55:54.813Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T12:57:32.310Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:00:05.773Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:01:11.852Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:01:14.361Z"}
+{"level":"error","message":"TypeError: ipKeyGenerator is not a function\n    at Object.keyGenerator (E:\\backend\\middleware\\rateLimiter.js:13:12)\n    at E:\\backend\\node_modules\\express-rate-limit\\dist\\index.cjs:710:32\n    at async E:\\backend\\node_modules\\express-rate-limit\\dist\\index.cjs:691:5","service":"heatwave-api","timestamp":"2025-10-03T13:01:40.045Z"}
+{"level":"error","message":"TypeError: ipKeyGenerator is not a function\n    at Object.keyGenerator (E:\\backend\\middleware\\rateLimiter.js:13:12)\n    at E:\\backend\\node_modules\\express-rate-limit\\dist\\index.cjs:710:32\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async E:\\backend\\node_modules\\express-rate-limit\\dist\\index.cjs:691:5","service":"heatwave-api","timestamp":"2025-10-03T13:01:43.104Z"}
+{"level":"error","message":"TypeError: ipKeyGenerator is not a function\n    at Object.keyGenerator (E:\\backend\\middleware\\rateLimiter.js:13:12)\n    at E:\\backend\\node_modules\\express-rate-limit\\dist\\index.cjs:710:32\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async E:\\backend\\node_modules\\express-rate-limit\\dist\\index.cjs:691:5","service":"heatwave-api","timestamp":"2025-10-03T13:01:48.220Z"}
+{"level":"error","message":"TypeError: ipKeyGenerator is not a function\n    at Object.keyGenerator (E:\\backend\\middleware\\rateLimiter.js:13:12)\n    at E:\\backend\\node_modules\\express-rate-limit\\dist\\index.cjs:710:32\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async E:\\backend\\node_modules\\express-rate-limit\\dist\\index.cjs:691:5","service":"heatwave-api","timestamp":"2025-10-03T13:02:05.675Z"}
+{"level":"error","message":"TypeError: ipKeyGenerator is not a function\n    at Object.keyGenerator (E:\\backend\\middleware\\rateLimiter.js:13:12)\n    at E:\\backend\\node_modules\\express-rate-limit\\dist\\index.cjs:710:32\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async E:\\backend\\node_modules\\express-rate-limit\\dist\\index.cjs:691:5","service":"heatwave-api","timestamp":"2025-10-03T13:02:29.974Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:03:25.451Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:03:30.334Z"}
+{"level":"info","message":"SIGINT received","service":"heatwave-api","timestamp":"2025-10-03T13:03:35.447Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:03:46.175Z"}
+{"level":"info","message":"GET /health - ::1","service":"heatwave-api","timestamp":"2025-10-03T13:03:53.297Z"}
+{"level":"info","message":"POST /api/auth/register - ::1","service":"heatwave-api","timestamp":"2025-10-03T13:04:54.809Z"}
+{"level":"info","message":"POST /api/auth/register - ::1","service":"heatwave-api","timestamp":"2025-10-03T13:05:11.789Z"}
+{"level":"info","message":"POST /api/auth/login - ::1","service":"heatwave-api","timestamp":"2025-10-03T13:14:32.313Z"}
+{"level":"info","message":"GET /api/users/me - ::1","service":"heatwave-api","timestamp":"2025-10-03T13:24:53.701Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:34:42.999Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:34:51.357Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:35:00.393Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:35:41.445Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:35:46.113Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:36:05.618Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:36:11.108Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:37:02.154Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:37:07.410Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:37:54.362Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:38:04.693Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:38:09.932Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:38:37.285Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:39:12.704Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:39:19.431Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:39:45.795Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:39:50.975Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:40:42.544Z"}
+{"level":"info","message":"GET /api/shelters/nearest?latitude=19.0760&longitude=72.8777&radius=5000&limit=5 - ::1","service":"heatwave-api","timestamp":"2025-10-03T13:52:46.830Z"}
+{"level":"info","message":"GET /favicon.ico - ::1","service":"heatwave-api","timestamp":"2025-10-03T13:52:46.961Z"}
+{"level":"info","message":"GET /api/shelters/nearest?latitude=19.0760&longitude=72.8777&radius=5000&limit=5 - ::1","service":"heatwave-api","timestamp":"2025-10-03T13:53:01.813Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:55:44.380Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T13:55:49.265Z"}
+{"level":"info","message":"GET /api/auth/login - ::1","service":"heatwave-api","timestamp":"2025-10-03T13:57:01.239Z"}
+{"level":"info","message":"POST /api/auth/login - ::1","service":"heatwave-api","timestamp":"2025-10-03T13:57:05.516Z"}
+{"level":"info","message":"POST /api/shelters - ::1","service":"heatwave-api","timestamp":"2025-10-03T13:58:10.792Z"}
+{"level":"error","message":"Geocoding error:","service":"heatwave-api","timestamp":"2025-10-03T13:58:10.985Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T15:01:06.376Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T15:01:49.883Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T15:02:04.268Z"}
+{"level":"info","message":"GET /api/shelters/nearest?latitude=19.0760&longitude=72.8777&radius=10&limit=5 - ::1","service":"heatwave-api","timestamp":"2025-10-03T15:02:25.554Z"}
+{"level":"info","message":"POST /api/shelters - ::1","service":"heatwave-api","timestamp":"2025-10-03T15:04:36.264Z"}
+{"level":"info","message":"POST /api/shelters - ::1","service":"heatwave-api","timestamp":"2025-10-03T15:04:44.456Z"}
+{"level":"info","message":"POST /api/shelters - ::1","service":"heatwave-api","timestamp":"2025-10-03T15:04:51.268Z"}
+{"level":"info","message":"GET /api/shelters/nearest?latitude=19.0760&longitude=72.8777&radius=10&limit=5 - ::1","service":"heatwave-api","timestamp":"2025-10-03T15:05:02.500Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T15:05:41.457Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T15:05:46.792Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-03T15:06:41.368Z"}
+{"level":"info","message":"GET /api/shelters/nearest?latitude=19.0760&longitude=72.8777&radius=10&limit=5 - ::1","service":"heatwave-api","timestamp":"2025-10-03T15:46:36.668Z"}
+{"level":"info","message":"SIGINT received","service":"heatwave-api","timestamp":"2025-10-03T18:53:54.697Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-05T04:55:42.221Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-05T05:02:28.791Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-05T05:18:49.348Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-05T05:53:40.248Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-05T10:15:31.846Z"}
+{"level":"info","message":"🚀 Server running on port 3000 in development mode","service":"heatwave-api","timestamp":"2025-10-05T10:15:41.115Z"}
+{"level":"info","message":"GET /api/shelters/city/Delhi - ::ffff:127.0.0.1","service":"heatwave-api","timestamp":"2025-10-05T10:23:48.797Z"}
+{"level":"info","message":"GET /api/shelters/city/mumbai - ::ffff:127.0.0.1","service":"heatwave-api","timestamp":"2025-10-05T10:24:20.576Z"}
